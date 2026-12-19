@@ -23,16 +23,11 @@ homepage = "https://github.com/jgraichen/salt-tower"
 pillar_dirs = "salt_tower.loader:pillar_dirs"
 render_dirs = "salt_tower.loader:renderers_dirs"
 
-[project.optional-dependencies]
-docs = [
-    "mike==2.2.0",
-    "mkdocs-awesome-pages-plugin==2.10.1",
-    "mkdocs-git-revision-date-plugin==0.3.2",
-    'mkdocs-material==9.7.7',
-    "setuptools",                             # required by mike
-]
-
 [dependency-groups]
+docs = [
+    "mike @ https://github.com/squidfunk/mike/releases/download/2.2.0+zensical-0.1.2/mike-2.2.0+zensical.0.1.2-py3-none-any.whl ; python_version >= '3.11'",
+    "zensical==0.1.7 ; python_version >= '3.11'",
+]
 test = ["pylint==4.1.5", "pytest==9.2.0"]
 lint = ["ruff==0.17.6"]
 dev = [

@@ -1,0 +1,67 @@
+[project]
+site_name = "Salt Tower"
+site_url = "https://jgraichen.github.io/salt-tower/"
+repo_url = "https://github.com/jgraichen/salt-tower"
+repo_name = "jgraichen/salt-tower"
+edit_uri = "edit/main/docs/"
+
+nav = [
+    "index.md",
+    "installation.md",
+    "configuration.md",
+    "tower.md",
+    "pillar.md",
+    { "Renderers" = [
+        "renderers/index.md",
+        "renderers/filter.md",
+        "renderers/text.md",
+        "renderers/yamlet.md",
+    ] },
+]
+
+[project.theme]
+features = [
+    "navigation.expand",
+    "navigation.indexes",
+    "navigation.instant",
+    "navigation.sections",
+    "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "blue"
+accent = "blue"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.plugins.git-revision-date-localized]
+type = "date"
+fallback_to_build_date = true
+
+[project.extra.version]
+provider = "mike"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+"pymdownx.details" = {}
+"pymdownx.highlight" = {}
+"pymdownx.inlinehilite" = {}
+"pymdownx.snippets" = {}
+"pymdownx.superfences" = {}
+"pymdownx.tabbed" = { alternate_style = true }
+toc = { permalink = true }
