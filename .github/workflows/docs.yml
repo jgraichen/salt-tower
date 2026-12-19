@@ -29,4 +29,4 @@ jobs:
           git config --global user.email "$(git --no-pager log --format=format:'%ae' -n 1)"
           git fetch origin gh-pages:gh-pages
       - run: echo "TAG=${GITHUB_REF#refs/*/}" >> $GITHUB_ENV
-      - run: uv run mike deploy --push ${TAG:-latest}
+      - run: uv run --only-group=docs mike deploy --push ${TAG:-latest}
