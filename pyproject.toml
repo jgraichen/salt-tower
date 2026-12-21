@@ -29,7 +29,7 @@ docs = [
     "zensical==0.1.7",
 ]
 test = ["pylint==4.1.5", "pytest==9.2.0"]
-lint = ["ruff==0.17.6"]
+lint = ["ruff==0.17.8"]
 dev = [
     { include-group = "test" },
     { include-group = "lint" },
